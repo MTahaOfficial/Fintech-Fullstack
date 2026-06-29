@@ -1,0 +1,432 @@
+.cards-page {
+  font-family: "Poppins", sans-serif;
+}
+
+.cards-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.cards-header h1 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.cards-header p {
+  margin-top: 8px;
+  color: #64748b;
+}
+
+.cards-header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.cards-header-actions a,
+.cards-header-actions button {
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.cards-header-actions a {
+  background: linear-gradient(135deg,#4f46e5,#7c3aed);
+  color: white;
+}
+
+.cards-header-actions button {
+  background: white;
+  border: 1px solid #e2e8f0;
+}
+
+.cards-header-actions a:hover,
+.cards-header-actions button:hover {
+  transform: translateY(-2px);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(380px,1fr));
+  gap: 28px;
+}
+
+.card-wrapper {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 45px rgba(15,23,42,.07);
+  border: 1px solid #e2e8f0;
+}
+
+.bank-card {
+  background: linear-gradient(135deg,#4f46e5,#7c3aed);
+  border-radius: 24px;
+  color: white;
+  padding: 28px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bank-card.frozen {
+  background: linear-gradient(135deg,#475569,#1e293b);
+}
+
+.bank-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bank-card-top span {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.bank-card-top svg {
+  font-size: 30px;
+}
+
+.bank-card h2 {
+  font-size: 30px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.bank-card-bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bank-card-bottom p {
+  opacity: .8;
+  font-size: 13px;
+}
+
+.bank-card-bottom h4 {
+  margin-top: 6px;
+  font-size: 17px;
+}
+
+.card-details-box {
+  display: flex;
+  justify-content: space-between;
+  margin: 24px 0;
+}
+
+.card-details-box p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.card-details-box h3 {
+  margin-top: 6px;
+  color: #0f172a;
+}
+
+.active {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.frozen {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card-actions a,
+.card-actions button {
+  flex: 1;
+  min-width: 110px;
+  height: 45px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: .25s;
+}
+
+.card-actions a {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.card-actions button {
+  background: #f8fafc;
+}
+
+.card-actions button:hover,
+.card-actions a:hover {
+  transform: translateY(-2px);
+}
+
+.card-actions .delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.cards-loading,
+.cards-empty {
+  background: white;
+  padding: 80px;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px solid #e2e8f0;
+}
+
+.cards-empty svg {
+  font-size: 70px;
+  color: #4f46e5;
+  margin-bottom: 20px;
+}
+
+.cards-empty h2 {
+  margin-bottom: 10px;
+}
+
+.cards-empty p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.cards-empty a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #4f46e5;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media(max-width:768px){
+
+.cards-header{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.cards-grid{
+grid-template-columns:1fr;
+}
+
+.bank-card h2{
+font-size:22px;
+letter-spacing:2px;
+}
+
+.card-actions{
+flex-direction:column;
+}
+
+}
+.add-card-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.add-card-preview {
+  background: white;
+  border-radius: 26px;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.07);
+}
+
+.add-card-form-card {
+  background: white;
+  border-radius: 26px;
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.07);
+}
+
+.add-card-form-card h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 22px;
+}
+
+.card-message {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.add-card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.add-card-form label {
+  color: #334155;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.add-card-form input,
+.add-card-form select {
+  height: 56px;
+  border-radius: 16px;
+  border: 1px solid #dbe3f0;
+  background: #f8fafc;
+  padding: 0 18px;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+}
+
+.add-card-form input:focus,
+.add-card-form select:focus {
+  background: white;
+  border-color: #6366f1;
+}
+
+.add-card-form button {
+  height: 58px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.25s;
+}
+
+.add-card-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(79, 70, 229, 0.28);
+}
+
+.add-card-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.card-details-container {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.card-details-container .bank-card {
+  min-height: 260px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.detail-card {
+  background: white;
+  border-radius: 24px;
+  padding: 26px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06);
+}
+
+.detail-card svg {
+  width: 54px;
+  height: 54px;
+  padding: 14px;
+  border-radius: 16px;
+  background: #eef2ff;
+  color: #4f46e5;
+  margin-bottom: 18px;
+}
+
+.detail-card h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.detail-card p {
+  color: #64748b;
+  font-weight: 700;
+}
+
+.freeze-btn {
+  grid-column: 1 / -1;
+  height: 58px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.freeze-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(79, 70, 229, 0.28);
+}
+
+@media (max-width: 1100px) {
+  .add-card-layout,
+  .card-details-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .add-card-form-card,
+  .add-card-preview {
+    padding: 22px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}

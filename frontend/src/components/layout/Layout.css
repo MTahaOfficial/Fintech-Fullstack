@@ -1,0 +1,24 @@
+.app-layout {
+  min-height: 100vh;
+  background: #f6f8fc;
+}
+
+.main-area {
+  margin-left: 300px;
+  min-height: 100vh;
+  background: #f6f8fc;
+}
+
+.page-content {
+  padding: 120px 34px 34px;
+}
+
+@media (max-width: 900px) {
+  .main-area {
+    margin-left: 0;
+  }
+
+  .page-content {
+    padding: 100px 20px 20px;
+  }
+}
